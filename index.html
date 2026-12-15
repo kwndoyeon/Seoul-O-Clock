@@ -4,6 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seoul O’Clock — A map of Seoul’s population, Hour by Hour</title>
+  <meta name="description" content="서울의 생활인구 데이터를 시간대별 모자이크 지도로 시각화한 인터랙티브 웹사이트입니다. 하루 24시간 동안 서울 9개 권역과 자치구, 행정동의 인구 변화를 탐색할 수 있습니다.">
+  <meta name="author" content="Doyeoun Kwon">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seoul O’Clock">
+  <meta property="og:title" content="Seoul O’Clock — A map of Seoul’s population, Hour by Hour">
+  <meta property="og:description" content="서울의 생활인구 데이터를 시간대별 모자이크 지도로 시각화한 인터랙티브 웹사이트입니다. 하루 24시간 동안 서울 9개 권역과 자치구, 행정동의 인구 변화를 탐색할 수 있습니다.">
+  <meta property="og:locale" content="ko_KR">
+
+  <!--
+    CREDITS / SOURCE ATTRIBUTION
+    Project: Seoul O’Clock
+    Design & Development: 권도연 (Doyeoun Kwon)
+
+    Population data
+    - Seoul Metropolitan Government / KT, Seoul Open Data Plaza
+      https://data.seoul.go.kr/
+    - Included dataset: LOCAL_PEOPLE_DONG (CSV), 2026-07-31
+      https://data.seoul.go.kr/dataList/OA-14991/S/1/datasetView.do
+    - API configured in config.js: Spop250mLocalResdDong (OA-23016)
+
+    Maps and geographic boundaries
+    - Overture Maps Foundation: https://overturemaps.org/
+    - OpenStreetMap contributors: https://www.openstreetmap.org/copyright
+    - OpenFreeMap (Positron): https://openfreemap.org/
+    - Administrative boundaries: raqoon886 / Local_HangJeongDong
+      https://github.com/raqoon886/Local_HangJeongDong
+
+    Photographs
+    - Wikimedia Commons: https://commons.wikimedia.org/
+    - Individual image sources and available creator names are listed in
+      photos.js and linked from the region detail page.
+      See each original file page for its license and attribution.
+
+    Sound recordings (Freesound; licenses as listed in project README)
+    - puterijessica, Korea Subway Station with train arrival announcement
+      https://freesound.org/s/180893/ (CC BY 3.0)
+    - ultradust (Andi Roselund), Seoul Sounds (CC BY 4.0)
+      Outdoor Festival 1: https://freesound.org/s/168033/
+      Restaurant Ambiance: https://freesound.org/s/167732/
+      City Fountain 1: https://freesound.org/s/168031/
+      Subway Ambiance: https://freesound.org/s/167737/
+    - Additional ambient sounds are synthesized using Web Audio.
+      Recordings may be looped, volume-adjusted and mixed with synthesized sounds.
+
+    Typography
+    - Pretendard v1.3.9: https://github.com/orioncactus/pretendard
+    - KoPubWorld Dotum: https://www.kopus.org/
+
+    Libraries
+    - D3.js v7: https://d3js.org/
+    - MapLibre GL JS v5: https://maplibre.org/
+    - PMTiles v4: https://github.com/protomaps/PMTiles
+  -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-kopubworld@1.0/dotum.min.css">
